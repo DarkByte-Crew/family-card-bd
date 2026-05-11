@@ -1,0 +1,14 @@
+# Prevent PHP execution in uploads folder
+Options -Indexes
+<Files ~ "\.php$">
+    Order Allow,Deny
+    Deny from all
+</Files>
+<Files ~ "\.php5$">
+    Order Allow,Deny
+    Deny from all
+</Files>
+<Files ~ "\.phtml$">
+    Order Allow,Deny
+    Deny from all
+</Files>
